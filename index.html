@@ -1,208 +1,885 @@
 <!DOCTYPE html>
-<html lang="en">
-  
+<html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE-edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Responsive Personal Portfolio Website Design | Codehal</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of Aditya Nouvandino Hendrawan">
+    <meta name="theme-color" content="#0b1120">
+    <title>Aditya Nouvandino Hendrawan | Portfolio</title>
 
-  <!-- box icons -->
-  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-  
-  <!-- custom css -->
-  <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
 </head>
-  
+
 <body>
 
-  <!-- header design -->
-  <header class="header">
-    <a href="#" class="logo">Portfolio</a>
+<!-- BACKGROUND EFFECT -->
+<div class="background-glow glow-one"></div>
+<div class="background-glow glow-two"></div>
 
-    <i class='bx bx-menu' id="menu-icon"></i>
+<!-- NAVBAR -->
+<header class="header">
+    <a href="#home" class="logo">My<span>Portfolio.</span></a>
 
-    <nav class="navbar">
-      <a href="#home" class"active">Home</a>
-      <a href="#about">About</a>
-      <a href="#services">Services</a>
-      <a href="#portfolio">Portfolio</a>
-      <a href="#contact">Contact</a>
+    <nav class="navbar" id="navbar">
+        <a href="#home" data-id="Beranda" data-en="Home">Beranda</a>
+        <a href="#about" data-id="Tentang" data-en="About">Tentang</a>
+        <a href="#education" data-id="Pendidikan" data-en="Education">Pendidikan</a>
+        <a href="#experience" data-id="Pengalaman" data-en="Experience">Pengalaman</a>
+        <a href="#achievement" data-id="Prestasi" data-en="Achievements">Prestasi</a>
+        <a href="#skills" data-id="Keahlian" data-en="Skills">Keahlian</a>
+        <a href="#projects" data-id="Proyek" data-en="Projects">Proyek</a>
+        <a href="#gallery" data-id="Galeri" data-en="Gallery">Galeri</a>
+        <a href="#cv" data-id="CV" data-en="CV">CV</a>
+        <a href="#contact" data-id="Kontak" data-en="Contact">Kontak</a>
     </nav>
-  </header>
 
-  <!-- home section design -->
-  <section class="home" id="home">
-    <div class="home-content">
-      <h3>Halo semuanya, perkenalkan nama saya</h3>
-      <h1>Aditya Nouvandino Hendrawan</h1>
-      <div class="home-img">
-      <img src="profile.jpg" alt="">
-      </div>
-      <h3>Aku adalah seorang <span class="multiple-text"></span></h3>
-      <p>Seorang laki-laki yang penuh semangat, rajin, bertanggung jawab, ramah, dan selalu ceria. Saya ingin terus melangkah maju, berkembang menjadi pribadi yang lebih baik, serta berani mengejar setiap impian. Saya percaya bahwa langkah kecil yang saya lakukan hari ini akan menjadi bagian dari perjalanan besar menuju kesuksesan di masa depan.</p>
-      <div class="social-media">
-        <a href="#"><i class='bx bxl-facebook'></i></a>
-        <a href="#"><i class='bx bxl-twitter'></i></a>
-        <a href="#"><i class='bx bxl-instagram-alt'></i></a>
-        <a href="#"><i class='bx bxl-linkedin'></i></a>
-      </div>
-      <a href="#" class="btn">Download CV</a>
+    <div class="header-right">
+        <div class="language-switch">
+            <button id="id-btn" class="lang-btn active">ID</button>
+            <button id="en-btn" class="lang-btn">EN</button>
+        </div>
+
+        <i class="bx bx-menu" id="menu-icon"></i>
+    </div>
+</header>
+
+<main>
+
+<!-- HOME -->
+<section class="home" id="home">
+
+    <div class="home-content reveal">
+        <span class="greeting"
+        data-id="SELAMAT DATANG DI PORTOFOLIO SAYA"
+        data-en="WELCOME TO MY PERSONAL PORTFOLIO">
+        SELAMAT DATANG DI PORTOFOLIO SAYA
+        </span>
+
+        <h1>
+            <span data-id="Halo, Saya" data-en="Hello, I'm">Halo, Saya</span>
+            <span class="name">Aditya Nouvandino Hendrawan</span>
+        </h1>
+
+        <h3>
+            <span data-id="Seorang Pelajar &" data-en="A Student &">Seorang Pelajar &</span>
+            <span class="typing-text">Content Creator</span>
+        </h3>
+
+        <p
+        data-id="Terus belajar, berkembang, dan menciptakan karya. Saya percaya bahwa setiap proses adalah langkah kecil untuk membangun masa depan yang lebih baik."
+        data-en="Keep learning, growing, and creating meaningful work. I believe every process is a small step toward building a better future.">
+        Terus belajar, berkembang, dan menciptakan karya. Saya percaya bahwa setiap proses adalah langkah kecil untuk membangun masa depan yang lebih baik.
+        </p>
+
+        <div class="social-media">
+            <a href="#" aria-label="Instagram"><i class="bx bxl-instagram"></i></a>
+            <a href="#" aria-label="TikTok"><i class="bx bxl-tiktok"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+            <a href="#" aria-label="WhatsApp"><i class="bx bxl-whatsapp"></i></a>
+        </div>
+
+        <div class="home-buttons">
+            <a href="#about" class="btn"
+            data-id="Jelajahi Profil"
+            data-en="Explore My Profile">Jelajahi Profil</a>
+
+            <a href="#contact" class="btn btn-outline"
+            data-id="Hubungi Saya"
+            data-en="Contact Me">Hubungi Saya</a>
+        </div>
     </div>
 
-    
-  </section>
-
-  <!-- about section design -->
-  <section class="about" id="about">
-    <div class="about-img">
-      <img src="profile.jpg" alt="">
+    <div class="home-img reveal">
+        <div class="image-frame">
+            <img src="images/profile.jpg" alt="Aditya Nouvandino Hendrawan">
+        </div>
+        <div class="image-decoration"></div>
     </div>
 
-    <div class="about-content">
-      <h2 class="heading">Sekilas <span >Tentang Saya</span></h2>
-      <p>Saya siswa baru di SMK Krian 1 Sidoarjo, dan mengambil jurusan Rekayasa Perangkat Lunak (RPL).
-      Sebelumnya saya bersekolah di SMP Negeri 1 Wonoayu. Impian saya adalah ingin menjadi seorang manajer perkantoran. Saya ingin memiliki kemampuan dalam mengatur pekerjaan, memimpin tim, dan bertanggung jawab terhadap tugas yang diberikan. Saya akan terus belajar dan mengembangkan kemampuan untuk mencapai impian tersebut. Tahun ini saya beranjak di usia 16 tahun, pada bulan November nanti.</p>
-      <a href="#" class="btn">Read More</a>
+</section>
+
+<!-- ABOUT -->
+<section class="about section-bg" id="about">
+
+    <h2 class="heading reveal">
+        <span data-id="Tentang" data-en="About">Tentang</span>
+        <span class="blue"
+        data-id="Saya" data-en="Me">Saya</span>
+    </h2>
+
+    <div class="about-container">
+
+        <div class="about-img reveal">
+            <img src="images/about.jpg" alt="Foto pribadi">
+        </div>
+
+        <div class="about-content reveal">
+
+            <h3
+            data-id="Pelajar yang Terus Bertumbuh"
+            data-en="A Student Who Keeps Growing">
+            Pelajar yang Terus Bertumbuh
+            </h3>
+
+            <p
+            data-id="Perkenalkan, saya Aditya Nouvandino Hendrawan, seorang pelajar SMK yang memiliki semangat untuk terus belajar, mencoba hal baru, dan mengembangkan kemampuan diri."
+            data-en="My name is Aditya Nouvandino Hendrawan, a vocational high school student who is passionate about learning, exploring new experiences, and developing personal skills.">
+            Perkenalkan, saya Aditya Nouvandino Hendrawan, seorang pelajar SMK yang memiliki semangat untuk terus belajar, mencoba hal baru, dan mengembangkan kemampuan diri.
+            </p>
+
+            <p
+            data-id="Saya tertarik pada dunia kreativitas, teknologi, desain, editing, fotografi, dan videografi. Selain kegiatan akademik, saya juga aktif mengikuti kegiatan organisasi dan pengembangan diri."
+            data-en="I am interested in creativity, technology, design, video editing, photography, and videography. Besides academics, I also participate in organizational and personal development activities.">
+            Saya tertarik pada dunia kreativitas, teknologi, desain, editing, fotografi, dan videografi. Selain kegiatan akademik, saya juga aktif mengikuti kegiatan organisasi dan pengembangan diri.
+            </p>
+
+            <p
+            data-id="Bagi saya, keberhasilan bukan hanya tentang hasil akhir, tetapi juga tentang proses, kedisiplinan, tanggung jawab, dan keberanian untuk terus mencoba."
+            data-en="To me, success is not only about the final result, but also about the process, discipline, responsibility, and courage to keep trying.">
+            Bagi saya, keberhasilan bukan hanya tentang hasil akhir, tetapi juga tentang proses, kedisiplinan, tanggung jawab, dan keberanian untuk terus mencoba.
+            </p>
+
+            <div class="about-info">
+                <p><strong data-id="Nama" data-en="Name">Nama</strong> : Aditya Nouvandino Hendrawan</p>
+                <p><strong data-id="Status" data-en="Status">Status</strong> : <span data-id="Pelajar" data-en="Student">Pelajar</span></p>
+                <p><strong data-id="Sekolah" data-en="School">Sekolah</strong> : SMK Krian 1 Sidoarjo</p>
+                <p><strong data-id="Kelas" data-en="Class">Kelas</strong> : X RPL 2</p>
+                <p><strong data-id="Domisili" data-en="Location">Domisili</strong> : Sidoarjo, Jawa Timur</p>
+                <p><strong data-id="Minat" data-en="Interests">Minat</strong> : <span data-id="Editing, Desain & Teknologi" data-en="Editing, Design & Technology">Editing, Desain & Teknologi</span></p>
+            </div>
+
+            <a href="#education" class="btn"
+            data-id="Lihat Perjalanan Saya"
+            data-en="Explore My Journey">
+            Lihat Perjalanan Saya
+            </a>
+
+        </div>
     </div>
-  </section>
+</section>
 
-  <!-- services section design -->
-  <section class="services" id="services">
-    <h2 class="heading">PLANING CITA - CITA <span>DI MASA DEPAN</span></h2>
+<!-- EDUCATION -->
+<section class="education" id="education">
 
-    <div class="services-container">
-      <div class="services-box">
-        <i claas='bx bx-code-alt' ></i>
-        <h3>Manajer Perkantoran, CEO, Editor, Videografer, Fotagrafer Profesional</h3>
-        <p>Saya tidak ingin hanya bermimpi, saya ingin membuktikannya. Dengan kerja keras, keberanian, dan kemauan untuk terus belajar, saya yakin bisa membangun masa depan sebagai manajer perkantoran, CEO, editor, fotografer, dan videografer profesional.
-          Saya berpegang pada prinsip untuk terus belajar, berani mencoba, dan tidak mudah menyerah. Saya percaya bahwa setiap proses membutuhkan kerja keras, disiplin, dan konsistensi untuk mencapai impian.</p>
-        <a href="#" class="btn">Read More</a>
-      </div>
+    <h2 class="heading reveal">
+        <span data-id="Riwayat" data-en="Educational">Riwayat</span>
+        <span class="blue"
+        data-id="Pendidikan" data-en="Background">Pendidikan</span>
+    </h2>
 
-      <div class="services-box">
-        <i claas='bx bxs-paint' ></i>
-        <h3>Apa itu Manajer Perkantoran dan CEO?</h3>
-        <p>Manajer perkantoran bertugas mengatur dan mengawasi kegiatan kantor agar berjalan dengan baik dan teratur. Sedangkan CEO adalah pemimpin utama perusahaan yang bertanggung jawab atas keputusan dan arah perusahaan.</p>
-        
-          
-      <div class="services-box"
-        <i claas='bx bx-bar-chart-alt' ></i>
-        <h3>Apa itu Editor, Fotografer, dan Videografer Profesional?</h3>
-        <p>Editor, fotografer, dan videografer profesional adalah pekerjaan yang berfokus pada membuat dan mengolah karya visual 
-          berupa foto, video, atau konten agar menarik dan berkualitas.</p>
-        <a href="#" class="btn">Read More</a>
-      </div>
-    </>
-  </section>
+    <div class="timeline">
 
-  <!-- portfolio section design -->
-  <section class="portfolio" id="portfolio">
-    <h2 class="heading">BEBERAPA <span>PROJECT TUGAS</span</h2>
-  
-    <div class="portfolio-container">
-      <div class="portfolio-box">
-        <img src="p1.jpg" alt="">
-        <div class="portfolio-layer">
-          <h3>Tugas Mapel Pemrograman Terstruktur</h3>
-          <div class="home-img">
-      <img src="tugaspt.jpg" alt="">
-          </div>
-          <p>Membuat text perkenalan menggunakan bahasa pemrograman python.</p>
-          <a href="#" ><i class='bx bx-link-external'></i></a>
+        <div class="timeline-item reveal">
+            <div class="timeline-icon">
+                <i class="bx bxs-graduation"></i>
+            </div>
+
+            <div class="timeline-content">
+                <span>2026 - Present</span>
+                <h3>SMK Krian 1 Sidoarjo</h3>
+                <p
+                data-id="Menempuh pendidikan Sekolah Menengah Kejuruan dan mengembangkan kemampuan akademik, teknologi, kreativitas, serta keterampilan."
+                data-en="Studying at a vocational high school while developing academic, technological, creative, and practical skills.">
+                Menempuh pendidikan Sekolah Menengah Kejuruan dan mengembangkan kemampuan akademik, teknologi, kreativitas, serta keterampilan.
+                </p>
+            </div>
         </div>
-      </div>
 
-      <div class="portfolio-box">
-        <img src="p2.jpg" alt="">
-        <div class="portfolio-layer">
-          <h3>Tugas Mapel Teknologi Jaringan Komputer </h3>
-          <div class="home-img">
-      <img src="tugastjk.jpg" alt="">
-          </div>
-          <p>Mempelajari dan membuat blogger di wordpress tentang mengenal komponen komputer dan bagaimana cara merakit komponen komputer dengan baik dan benar.</p>
-          <a href="#" ><i class='bx bx-link-external'></i></a>
-        </div>
-      </div>
+        <div class="timeline-item reveal">
+            <div class="timeline-icon">
+                <i class="bx bxs-school"></i>
+            </div>
 
-      <div class="portfolio-box">
-        <img src="p3.jpg" alt="">
-        <div class="portfolio-layer">
-          <h3>Tugas Mapel Pemrograman Berorientasi Objek</h3>
-          <p>Mempelajari dan membuat bahasa pemrograman atau koding tentang data diri dan data nilai siswa.</p>
-          <a href="#" ><i class='bx bx-link-external'></i></a>
+            <div class="timeline-content">
+                <span>2023 - 2026</span>
+                <h3>SMP Negeri 1 Wonoayu</h3>
+                <p
+                data-id="Mengembangkan kemampuan kepemimpinan, kedisiplinan, kerja sama, dan tanggung jawab melalui pembelajaran dan kegiatan organisasi."
+                data-en="Developed leadership, discipline, teamwork, and responsibility through academic and organizational activities.">
+                Mengembangkan kemampuan kepemimpinan, kedisiplinan, kerja sama, dan tanggung jawab melalui pembelajaran dan kegiatan organisasi.
+                </p>
+            </div>
         </div>
-      </div>
 
-      <div class="portfolio-box">
-        <img src="p4.jpg" alt="">
-        <div class="portfolio-layer">
-          <h3>"Next project?"</h3>
-          <p>...</p>
-          <a href="#" ><i class='bx bx-link-external'></i></a>
-        </div>
-      </div>
-
-      <div class="portfolio-box">
-        <img src="p5.jpg" alt="">
-        <div class="portfolio-layer">
-          <h3>"Next project?"</h3>
-          <p>...</p>
-          <a href="#" ><i class='bx bx-link-external'></i></a>
-        </div>
-      </div>
-
-      <div class="portfolio-box">
-        <img src="p6.jpg" alt="">
-        <div class="portfolio-layer">
-          <h3>"Next project"</h3>
-          <p>...</p>
-          <a href="#" ><i class='bx bx-link-external'></i></a>
-        </div>
-      </div>
     </div>
-  </section>
+</section>
 
-  <!-- contact section design -->
-  <section class="contact" id="contact">
-    <h2 class="heading">Follow<span> Me!</span></h2>
-    <h1 class="heading">Instagram: @therealpannzx_</span></h3>
-    <h1 class="heading">Tik Tok: @nouvanors</span></h1>
+<!-- EXPERIENCE -->
+<section class="experience section-bg" id="experience">
 
-    <form action="#">
-      <div class="input-box">
-        <input type="text" placeholder="Full Name">
-        <input type="email" placeholder="Email Address">
-      </div>
-      <div class="input-box">
-        <input type="number" placeholder="Mobile Number">
-        <input type="text" placeholder="Email Subject">
-      </div>
-      <textarea name="" id="" cols="30" rows="10" placeholder="Your Message"></textarea>
-      <input type="submit" value="Send Message" class="btn">
-    </form>
-  </section>
+    <h2 class="heading reveal">
+        <span data-id="Pengalaman" data-en="Organizational">Pengalaman</span>
+        <span class="blue"
+        data-id="Organisasi" data-en="Experience">Organisasi</span>
+    </h2>
 
-  <!-- footer design -->
-  <footer class="footer">
-    <div class="footer-text">
-      <p>Copyright &copy; 2023 by Codehal | All Rights Reserved.</p>
+    <div class="card-grid">
+
+        <article class="info-card reveal">
+            <i class="bx bx-shield-quarter"></i>
+            <h3 data-id="Ketua Paskibra" data-en="Paskibra Leader">Ketua Paskibra</h3>
+            <span>2025 - 2026</span>
+            <p
+            data-id="Memimpin anggota, mengoordinasikan kegiatan, menjaga kedisiplinan, dan membangun kerja sama tim."
+            data-en="Led members, coordinated activities, maintained discipline, and developed teamwork.">
+            Memimpin anggota, mengoordinasikan kegiatan, menjaga kedisiplinan, dan membangun kerja sama tim.
+            </p>
+        </article>
+
+        <article class="info-card reveal">
+            <i class="bx bx-group"></i>
+            <h3 data-id="Wakil Ketua Paskibra" data-en="Vice Paskibra Leader">Wakil Ketua Paskibra</h3>
+            <span>2024 - 2025</span>
+            <p
+            data-id="Membantu kepemimpinan organisasi dan mendukung pelaksanaan program kerja."
+            data-en="Supported organizational leadership and helped implement organizational programs.">
+            Membantu kepemimpinan organisasi dan mendukung pelaksanaan program kerja.
+            </p>
+        </article>
+
+        <article class="info-card reveal">
+            <i class="bx bx-user-voice"></i>
+            <h3 data-id="Ketua Kelas" data-en="Class Leader">Ketua Kelas</h3>
+            <span>2023 - 2025</span>
+            <p
+            data-id="Menjadi penghubung antara siswa dan guru serta membantu menjaga kekompakan kelas."
+            data-en="Served as a liaison between students and teachers while helping maintain class unity.">
+            Menjadi penghubung antara siswa dan guru serta membantu menjaga kekompakan kelas.
+            </p>
+        </article>
+
+        <article class="info-card reveal">
+            <i class="bx bx-book-open"></i>
+            <h3 data-id="Duta Literasi" data-en="Literacy Ambassador">Duta Literasi</h3>
+            <span>2023 - 2024</span>
+            <p
+            data-id="Mendukung budaya membaca, meningkatkan minat literasi, dan mengajak siswa mengembangkan wawasan."
+            data-en="Promoted reading culture, encouraged literacy, and inspired students to broaden their knowledge.">
+            Mendukung budaya membaca, meningkatkan minat literasi, dan mengajak siswa mengembangkan wawasan.
+            </p>
+        </article>
+
+    </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section class="achievement" id="achievement">
+
+    <h2 class="heading reveal">
+        <span data-id="Prestasi &" data-en="Achievements &">Prestasi &</span>
+        <span class="blue"
+        data-id="Pencapaian" data-en="Milestones">Pencapaian</span>
+    </h2>
+
+    <div class="card-grid">
+
+        <article class="info-card reveal">
+            <i class="bx bx-trophy"></i>
+            <h3 data-id="Pengalaman Kompetisi" data-en="Competition Experience">Pengalaman Kompetisi</h3>
+            <p
+            data-id="Mengikuti berbagai kegiatan kompetisi dan pengembangan kemampuan melalui pengalaman di sekolah."
+            data-en="Participated in competitions and skill development activities through school experiences.">
+            Mengikuti berbagai kegiatan kompetisi dan pengembangan kemampuan melalui pengalaman di sekolah.
+            </p>
+        </article>
+
+        <article class="info-card reveal">
+            <i class="bx bx-microphone"></i>
+            <h3 data-id="Cerdas Cermat & Debat" data-en="Quiz & Debate">Cerdas Cermat & Debat</h3>
+            <p
+            data-id="Berhasil melewati tahap penyisihan dan mendapatkan pengalaman dalam menyampaikan pendapat serta berpikir kritis."
+            data-en="Advanced through the preliminary round and gained experience in expressing opinions and critical thinking.">
+            Berhasil melewati tahap penyisihan dan mendapatkan pengalaman dalam menyampaikan pendapat serta berpikir kritis.
+            </p>
+        </article>
+
+        <article class="info-card reveal">
+            <i class="bx bx-medal"></i>
+            <h3 data-id="Kepemimpinan" data-en="Leadership">Kepemimpinan</h3>
+            <p
+            data-id="Mendapatkan pengalaman memimpin dan menjalankan tanggung jawab dalam organisasi sekolah."
+            data-en="Gained experience in leadership and carrying out responsibilities within school organizations.">
+            Mendapatkan pengalaman memimpin dan menjalankan tanggung jawab dalam organisasi sekolah.
+            </p>
+        </article>
+
     </div>
 
-    <div class="footer-iconTop">
-      <a herf="#home"><i class='bx bx-up-arrow-alt'></i></a>
+    <p class="note reveal"
+    data-id="Tambahkan nama lomba, tahun, dan sertifikat resmi jika tersedia."
+    data-en="Add competition names, years, and official certificates when available.">
+    Tambahkan nama lomba, tahun, dan sertifikat resmi jika tersedia.
+    </p>
+</section>
+
+<!-- SKILLS -->
+<section class="skills section-bg" id="skills">
+
+    <h2 class="heading reveal">
+        <span data-id="Keahlian &" data-en="Skills &">Keahlian &</span>
+        <span class="blue"
+        data-id="Kemampuan" data-en="Abilities">Kemampuan</span>
+    </h2>
+
+    <div class="skills-container">
+
+        <div class="skill-box reveal">
+            <div class="skill-info">
+                <h3 data-id="Editing Video" data-en="Video Editing">Editing Video</h3>
+                <span>85%</span>
+            </div>
+            <div class="progress-bar"><span style="--level:85%"></span></div>
+        </div>
+
+        <div class="skill-box reveal">
+            <div class="skill-info">
+                <h3 data-id="Desain Grafis" data-en="Graphic Design">Desain Grafis</h3>
+                <span>80%</span>
+            </div>
+            <div class="progress-bar"><span style="--level:80%"></span></div>
+        </div>
+
+        <div class="skill-box reveal">
+            <div class="skill-info">
+                <h3 data-id="Fotografi & Videografi" data-en="Photography & Videography">Fotografi & Videografi</h3>
+                <span>75%</span>
+            </div>
+            <div class="progress-bar"><span style="--level:75%"></span></div>
+        </div>
+
+        <div class="skill-box reveal">
+            <div class="skill-info">
+                <h3 data-id="Public Speaking" data-en="Public Speaking">Public Speaking</h3>
+                <span>75%</span>
+            </div>
+            <div class="progress-bar"><span style="--level:75%"></span></div>
+        </div>
+
+        <div class="skill-box reveal">
+            <div class="skill-info">
+                <h3 data-id="Kerja Sama Tim" data-en="Teamwork">Kerja Sama Tim</h3>
+                <span>90%</span>
+            </div>
+            <div class="progress-bar"><span style="--level:90%"></span></div>
+        </div>
+
+        <div class="skill-box reveal">
+            <div class="skill-info">
+                <h3 data-id="Kepemimpinan" data-en="Leadership">Kepemimpinan</h3>
+                <span>85%</span>
+            </div>
+            <div class="progress-bar"><span style="--level:85%"></span></div>
+        </div>
+
     </div>
-  </footer>
 
+    <p class="note reveal"
+    data-id="Persentase merupakan contoh. Sesuaikan dengan kemampuan sebenarnya."
+    data-en="These percentages are examples. Adjust them to reflect your actual abilities.">
+    Persentase merupakan contoh. Sesuaikan dengan kemampuan sebenarnya.
+    </p>
+</section>
 
-  <!-- scroll reveal -->
-<script src="https://unpkg.com/scrollreveal"></script>
+<!-- PROJECTS -->
+<section class="projects" id="projects">
 
-  <!-- typed js -->
-  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-  
-  <!-- custom js -->
-  <script src="script.js"></script>
-</body>
-  
-</html>
+    <h2 class="heading reveal">
+        <span data-id="Proyek &" data-en="Projects &">Proyek &</span>
+        <span class="blue"
+        data-id="Karya" data-en="Works">Karya</span>
+    </h2>
+
+    <div class="projects-container">
+
+        <article class="project-card reveal">
+            <div class="project-image">
+                <img src="images/project1.jpg" alt="Vending Machine Project">
+            </div>
+            <div class="project-content">
+                <span class="project-category">PROGRAMMING</span>
+                <h3>Website Vending Machine</h3>
+                <p
+                data-id="Proyek pembelajaran pemrograman berorientasi objek dengan konsep mesin penjual otomatis."
+                data-en="An object-oriented programming learning project based on an automated vending machine concept.">
+                Proyek pembelajaran pemrograman berorientasi objek dengan konsep mesin penjual otomatis.
+                </p>
+                <a href="#" class="project-link" data-id="Lihat Proyek" data-en="View Project">Lihat Proyek <i class="bx bx-link-external"></i></a>
+            </div>
+        </article>
+
+        <article class="project-card reveal">
+            <div class="project-image">
+                <img src="images/project2.jpg" alt="UMKM Poster Design">
+            </div>
+            <div class="project-content">
+                <span class="project-category">GRAPHIC DESIGN</span>
+                <h3 data-id="Desain Poster UMKM" data-en="Small Business Poster Design">Desain Poster UMKM</h3>
+                <p
+                data-id="Membuat desain poster promosi produk UMKM dengan memperhatikan kreativitas dan penyampaian informasi."
+                data-en="Created promotional poster designs for small business products with a focus on creativity and clear information.">
+                Membuat desain poster promosi produk UMKM dengan memperhatikan kreativitas dan penyampaian informasi.
+                </p>
+                <a href="#" class="project-link" data-id="Lihat Proyek" data-en="View Project">Lihat Proyek <i class="bx bx-link-external"></i></a>
+            </div>
+        </article>
+
+        <article class="project-card reveal">
+            <div class="project-image">
+                <img src="images/project3.jpg" alt="Digital Presentation">
+            </div>
+            <div class="project-content">
+                <span class="project-category">PRESENTATION</span>
+                <h3 data-id="Presentasi Digital" data-en="Digital Presentation">Presentasi Digital</h3>
+                <p
+                data-id="Membuat media presentasi pembelajaran yang informatif, terstruktur, dan menarik."
+                data-en="Created informative, well-structured, and engaging digital learning presentations.">
+                Membuat media presentasi pembelajaran yang informatif, terstruktur, dan menarik.
+                </p>
+                <a href="#" class="project-link" data-id="Lihat Proyek" data-en="View Project">Lihat <!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of Aditya Nouvandino Hendrawan">
+    <meta name="theme-color" content="#0b1120">
+    <title>Aditya Nouvandino Hendrawan | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- BACKGROUND EFFECT -->
+<div class="background-glow glow-one"></div>
+<div class="background-glow glow-two"></div>
+
+<!-- NAVBAR -->
+<header class="header">
+    <a href="#home" class="logo">My<span>Portfolio.</span></a>
+
+    <nav class="navbar" id="navbar">
+        <a href="#home" data-id="Beranda" data-en="Home">Beranda</a>
+        <a href="#about" data-id="Tentang" data-en="About">Tentang</a>
+        <a href="#education" data-id="Pendidikan" data-en="Education">Pendidikan</a>
+        <a href="#experience" data-id="Pengalaman" data-en="Experience">Pengalaman</a>
+        <a href="#achievement" data-id="Prestasi" data-en="Achievements">Prestasi</a>
+        <a href="#skills" data-id="Keahlian" data-en="Skills">Keahlian</a>
+        <a href="#projects" data-id="Proyek" data-en="Projects">Proyek</a>
+        <a href="#gallery" data-id="Galeri" data-en="Gallery">Galeri</a>
+        <a href="#cv" data-id="CV" data-en="CV">CV</a>
+        <a href="#contact" data-id="Kontak" data-en="Contact">Kontak</a>
+    </nav>
+
+    <div class="header-right">
+        <div class="language-switch">
+            <button id="id-btn" class="lang-btn active">ID</button>
+            <button id="en-btn" class="lang-btn">EN</button>
+        </div>
+
+        <i class="bx bx-menu" id="menu-icon"></i>
+    </div>
+</header>
+
+<main>
+
+<!-- HOME -->
+<section class="home" id="home">
+
+    <div class="home-content reveal">
+        <span class="greeting"
+        data-id="SELAMAT DATANG DI PORTOFOLIO SAYA"
+        data-en="WELCOME TO MY PERSONAL PORTFOLIO">
+        SELAMAT DATANG DI PORTOFOLIO SAYA
+        </span>
+
+        <h1>
+            <span data-id="Halo, Saya" data-en="Hello, I'm">Halo, Saya</span>
+            <span class="name">Aditya Nouvandino Hendrawan</span>
+        </h1>
+
+        <h3>
+            <span data-id="Seorang Pelajar &" data-en="A Student &">Seorang Pelajar &</span>
+            <span class="typing-text">Content Creator</span>
+        </h3>
+
+        <p
+        data-id="Terus belajar, berkembang, dan menciptakan karya. Saya percaya bahwa setiap proses adalah langkah kecil untuk membangun masa depan yang lebih baik."
+        data-en="Keep learning, growing, and creating meaningful work. I believe every process is a small step toward building a better future.">
+        Terus belajar, berkembang, dan menciptakan karya. Saya percaya bahwa setiap proses adalah langkah kecil untuk membangun masa depan yang lebih baik.
+        </p>
+
+        <div class="social-media">
+            <a href="#" aria-label="Instagram"><i class="bx bxl-instagram"></i></a>
+            <a href="#" aria-label="TikTok"><i class="bx bxl-tiktok"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+            <a href="#" aria-label="WhatsApp"><i class="bx bxl-whatsapp"></i></a>
+        </div>
+
+        <div class="home-buttons">
+            <a href="#about" class="btn"
+            data-id="Jelajahi Profil"
+            data-en="Explore My Profile">Jelajahi Profil</a>
+
+            <a href="#contact" class="btn btn-outline"
+            data-id="Hubungi Saya"
+            data-en="Contact Me">Hubungi Saya</a>
+        </div>
+    </div>
+
+    <div class="home-img reveal">
+        <div class="image-frame">
+            <img src="images/profile.jpg" alt="Aditya Nouvandino Hendrawan">
+        </div>
+        <div class="image-decoration"></div>
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+<section class="about section-bg" id="about">
+
+    <h2 class="heading reveal">
+        <span data-id="Tentang" data-en="About">Tentang</span>
+        <span class="blue"
+        data-id="Saya" data-en="Me">Saya</span>
+    </h2>
+
+    <div class="about-container">
+
+        <div class="about-img reveal">
+            <img src="images/about.jpg" alt="Foto pribadi">
+        </div>
+
+        <div class="about-content reveal">
+
+            <h3
+            data-id="Pelajar yang Terus Bertumbuh"
+            data-en="A Student Who Keeps Growing">
+            Pelajar yang Terus Bertumbuh
+            </h3>
+
+            <p
+            data-id="Perkenalkan, saya Aditya Nouvandino Hendrawan, seorang pelajar SMK yang memiliki semangat untuk terus belajar, mencoba hal baru, dan mengembangkan kemampuan diri."
+            data-en="My name is Aditya Nouvandino Hendrawan, a vocational high school student who is passionate about learning, exploring new experiences, and developing personal skills.">
+            Perkenalkan, saya Aditya Nouvandino Hendrawan, seorang pelajar SMK yang memiliki semangat untuk terus belajar, mencoba hal baru, dan mengembangkan kemampuan diri.
+            </p>
+
+            <p
+            data-id="Saya tertarik pada dunia kreativitas, teknologi, desain, editing, fotografi, dan videografi. Selain kegiatan akademik, saya juga aktif mengikuti kegiatan organisasi dan pengembangan diri."
+            data-en="I am interested in creativity, technology, design, video editing, photography, and videography. Besides academics, I also participate in organizational and personal development activities.">
+            Saya tertarik pada dunia kreativitas, teknologi, desain, editing, fotografi, dan videografi. Selain kegiatan akademik, saya juga aktif mengikuti kegiatan organisasi dan pengembangan diri.
+            </p>
+
+            <p
+            data-id="Bagi saya, keberhasilan bukan hanya tentang hasil akhir, tetapi juga tentang proses, kedisiplinan, tanggung jawab, dan keberanian untuk terus mencoba."
+            data-en="To me, success is not only about the final result, but also about the process, discipline, responsibility, and courage to keep trying.">
+            Bagi saya, keberhasilan bukan hanya tentang hasil akhir, tetapi juga tentang proses, kedisiplinan, tanggung jawab, dan keberanian untuk terus mencoba.
+            </p>
+
+            <div class="about-info">
+                <p><strong data-id="Nama" data-en="Name">Nama</strong> : Aditya Nouvandino Hendrawan</p>
+                <p><strong data-id="Status" data-en="Status">Status</strong> : <span data-id="Pelajar" data-en="Student">Pelajar</span></p>
+                <p><strong data-id="Sekolah" data-en="School">Sekolah</strong> : SMK Krian 1 Sidoarjo</p>
+                <p><strong data-id="Kelas" data-en="Class">Kelas</strong> : X RPL 2</p>
+                <p><strong data-id="Domisili" data-en="Location">Domisili</strong> : Sidoarjo, Jawa Timur</p>
+                <p><strong data-id="Minat" data-en="Interests">Minat</strong> : <span data-id="Editing, Desain & Teknologi" data-en="Editing, Design & Technology">Editing, Desain & Teknologi</span></p>
+            </div>
+
+            <a href="#education" class="btn"
+            data-id="Lihat Perjalanan Saya"
+            data-en="Explore My Journey">
+            Lihat Perjalanan Saya
+            </a>
+
+        </div>
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="education" id="education">
+
+    <h2 class="heading reveal">
+        <span data-id="Riwayat" data-en="Educational">Riwayat</span>
+        <span class="blue"
+        data-id="Pendidikan" data-en="Background">Pendidikan</span>
+    </h2>
+
+    <div class="timeline">
+
+        <div class="timeline-item reveal">
+            <div class="timeline-icon">
+                <i class="bx bxs-graduation"></i>
+            </div>
+
+            <div class="timeline-content">
+                <span>2026 - Present</span>
+                <h3>SMK Krian 1 Sidoarjo</h3>
+                <p
+                data-id="Menempuh pendidikan Sekolah Menengah Kejuruan dan mengembangkan kemampuan akademik, teknologi, kreativitas, serta keterampilan."
+                data-en="Studying at a vocational high school while developing academic, technological, creative, and practical skills.">
+                Menempuh pendidikan Sekolah Menengah Kejuruan dan mengembangkan kemampuan akademik, teknologi, kreativitas, serta keterampilan.
+                </p>
+            </div>
+        </div>
+
+        <div class="timeline-item reveal">
+            <div class="timeline-icon">
+                <i class="bx bxs-school"></i>
+            </div>
+
+            <div class="timeline-content">
+                <span>2023 - 2026</span>
+                <h3>SMP Negeri 1 Wonoayu</h3>
+                <p
+                data-id="Mengembangkan kemampuan kepemimpinan, kedisiplinan, kerja sama, dan tanggung jawab melalui pembelajaran dan kegiatan organisasi."
+                data-en="Developed leadership, discipline, teamwork, and responsibility through academic and organizational activities.">
+                Mengembangkan kemampuan kepemimpinan, kedisiplinan, kerja sama, dan tanggung jawab melalui pembelajaran dan kegiatan organisasi.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="experience section-bg" id="experience">
+
+    <h2 class="heading reveal">
+        <span data-id="Pengalaman" data-en="Organizational">Pengalaman</span>
+        <span class="blue"
+        data-id="Organisasi" data-en="Experience">Organisasi</span>
+    </h2>
+
+    <div class="card-grid">
+
+        <article class="info-card reveal">
+            <i class="bx bx-shield-quarter"></i>
+            <h3 data-id="Ketua Paskibra" data-en="Paskibra Leader">Ketua Paskibra</h3>
+            <span>2025 - 2026</span>
+            <p
+            data-id="Memimpin anggota, mengoordinasikan kegiatan, menjaga kedisiplinan, dan membangun kerja sama tim."
+            data-en="Led members, coordinated activities, maintained discipline, and developed teamwork.">
+            Memimpin anggota, mengoordinasikan kegiatan, menjaga kedisiplinan, dan membangun kerja sama tim.
+            </p>
+        </article>
+
+        <article class="info-card reveal">
+            <i class="bx bx-group"></i>
+            <h3 data-id="Wakil Ketua Paskibra" data-en="Vice Paskibra Leader">Wakil Ketua Paskibra</h3>
+            <span>2024 - 2025</span>
+            <p
+            data-id="Membantu kepemimpinan organisasi dan mendukung pelaksanaan program kerja."
+            data-en="Supported organizational leadership and helped implement organizational programs.">
+            Membantu kepemimpinan organisasi dan mendukung pelaksanaan program kerja.
+            </p>
+        </article>
+
+        <article class="info-card reveal">
+            <i class="bx bx-user-voice"></i>
+            <h3 data-id="Ketua Kelas" data-en="Class Leader">Ketua Kelas</h3>
+            <span>2023 - 2025</span>
+            <p
+            data-id="Menjadi penghubung antara siswa dan guru serta membantu menjaga kekompakan kelas."
+            data-en="Served as a liaison between students and teachers while helping maintain class unity.">
+            Menjadi penghubung antara siswa dan guru serta membantu menjaga kekompakan kelas.
+            </p>
+        </article>
+
+        <article class="info-card reveal">
+            <i class="bx bx-book-open"></i>
+            <h3 data-id="Duta Literasi" data-en="Literacy Ambassador">Duta Literasi</h3>
+            <span>2023 - 2024</span>
+            <p
+            data-id="Mendukung budaya membaca, meningkatkan minat literasi, dan mengajak siswa mengembangkan wawasan."
+            data-en="Promoted reading culture, encouraged literacy, and inspired students to broaden their knowledge.">
+            Mendukung budaya membaca, meningkatkan minat literasi, dan mengajak siswa mengembangkan wawasan.
+            </p>
+        </article>
+
+    </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section class="achievement" id="achievement">
+
+    <h2 class="heading reveal">
+        <span data-id="Prestasi &" data-en="Achievements &">Prestasi &</span>
+        <span class="blue"
+        data-id="Pencapaian" data-en="Milestones">Pencapaian</span>
+    </h2>
+
+    <div class="card-grid">
+
+        <article class="info-card reveal">
+            <i class="bx bx-trophy"></i>
+            <h3 data-id="Pengalaman Kompetisi" data-en="Competition Experience">Pengalaman Kompetisi</h3>
+            <p
+            data-id="Mengikuti berbagai kegiatan kompetisi dan pengembangan kemampuan melalui pengalaman di sekolah."
+            data-en="Participated in competitions and skill development activities through school experiences.">
+            Mengikuti berbagai kegiatan kompetisi dan pengembangan kemampuan melalui pengalaman di sekolah.
+            </p>
+        </article>
+
+        <article class="info-card reveal">
+            <i class="bx bx-microphone"></i>
+            <h3 data-id="Cerdas Cermat & Debat" data-en="Quiz & Debate">Cerdas Cermat & Debat</h3>
+            <p
+            data-id="Berhasil melewati tahap penyisihan dan mendapatkan pengalaman dalam menyampaikan pendapat serta berpikir kritis."
+            data-en="Advanced through the preliminary round and gained experience in expressing opinions and critical thinking.">
+            Berhasil melewati tahap penyisihan dan mendapatkan pengalaman dalam menyampaikan pendapat serta berpikir kritis.
+            </p>
+        </article>
+
+        <article class="info-card reveal">
+            <i class="bx bx-medal"></i>
+            <h3 data-id="Kepemimpinan" data-en="Leadership">Kepemimpinan</h3>
+            <p
+            data-id="Mendapatkan pengalaman memimpin dan menjalankan tanggung jawab dalam organisasi sekolah."
+            data-en="Gained experience in leadership and carrying out responsibilities within school organizations.">
+            Mendapatkan pengalaman memimpin dan menjalankan tanggung jawab dalam organisasi sekolah.
+            </p>
+        </article>
+
+    </div>
+
+    <p class="note reveal"
+    data-id="Tambahkan nama lomba, tahun, dan sertifikat resmi jika tersedia."
+    data-en="Add competition names, years, and official certificates when available.">
+    Tambahkan nama lomba, tahun, dan sertifikat resmi jika tersedia.
+    </p>
+</section>
+
+<!-- SKILLS -->
+<section class="skills section-bg" id="skills">
+
+    <h2 class="heading reveal">
+        <span data-id="Keahlian &" data-en="Skills &">Keahlian &</span>
+        <span class="blue"
+        data-id="Kemampuan" data-en="Abilities">Kemampuan</span>
+    </h2>
+
+    <div class="skills-container">
+
+        <div class="skill-box reveal">
+            <div class="skill-info">
+                <h3 data-id="Editing Video" data-en="Video Editing">Editing Video</h3>
+                <span>85%</span>
+            </div>
+            <div class="progress-bar"><span style="--level:85%"></span></div>
+        </div>
+
+        <div class="skill-box reveal">
+            <div class="skill-info">
+                <h3 data-id="Desain Grafis" data-en="Graphic Design">Desain Grafis</h3>
+                <span>80%</span>
+            </div>
+            <div class="progress-bar"><span style="--level:80%"></span></div>
+        </div>
+
+        <div class="skill-box reveal">
+            <div class="skill-info">
+                <h3 data-id="Fotografi & Videografi" data-en="Photography & Videography">Fotografi & Videografi</h3>
+                <span>75%</span>
+            </div>
+            <div class="progress-bar"><span style="--level:75%"></span></div>
+        </div>
+
+        <div class="skill-box reveal">
+            <div class="skill-info">
+                <h3 data-id="Public Speaking" data-en="Public Speaking">Public Speaking</h3>
+                <span>75%</span>
+            </div>
+            <div class="progress-bar"><span style="--level:75%"></span></div>
+        </div>
+
+        <div class="skill-box reveal">
+            <div class="skill-info">
+                <h3 data-id="Kerja Sama Tim" data-en="Teamwork">Kerja Sama Tim</h3>
+                <span>90%</span>
+            </div>
+            <div class="progress-bar"><span style="--level:90%"></span></div>
+        </div>
+
+        <div class="skill-box reveal">
+            <div class="skill-info">
+                <h3 data-id="Kepemimpinan" data-en="Leadership">Kepemimpinan</h3>
+                <span>85%</span>
+            </div>
+            <div class="progress-bar"><span style="--level:85%"></span></div>
+        </div>
+
+    </div>
+
+    <p class="note reveal"
+    data-id="Persentase merupakan contoh. Sesuaikan dengan kemampuan sebenarnya."
+    data-en="These percentages are examples. Adjust them to reflect your actual abilities.">
+    Persentase merupakan contoh. Sesuaikan dengan kemampuan sebenarnya.
+    </p>
+</section>
+
+<!-- PROJECTS -->
+<section class="projects" id="projects">
+
+    <h2 class="heading reveal">
+        <span data-id="Proyek &" data-en="Projects &">Proyek &</span>
+        <span class="blue"
+        data-id="Karya" data-en="Works">Karya</span>
+    </h2>
+
+    <div class="projects-container">
+
+        <article class="project-card reveal">
+            <div class="project-image">
+                <img src="images/project1.jpg" alt="Vending Machine Project">
+            </div>
+            <div class="project-content">
+                <span class="project-category">PROGRAMMING</span>
+                <h3>Website Vending Machine</h3>
+                <p
+                data-id="Proyek pembelajaran pemrograman berorientasi objek dengan konsep mesin penjual otomatis."
+                data-en="An object-oriented programming learning project based on an automated vending machine concept.">
+                Proyek pembelajaran pemrograman berorientasi objek dengan konsep mesin penjual otomatis.
+                </p>
+                <a href="#" class="project-link" data-id="Lihat Proyek" data-en="View Project">Lihat Proyek <i class="bx bx-link-external"></i></a>
+            </div>
+        </article>
+
+        <article class="project-card reveal">
+            <div class="project-image">
+                <img src="images/project2.jpg" alt="UMKM Poster Design">
+            </div>
+            <div class="project-content">
+                <span class="project-category">GRAPHIC DESIGN</span>
+                <h3 data-id="Desain Poster UMKM" data-en="Small Business Poster Design">Desain Poster UMKM</h3>
+                <p
+                data-id="Membuat desain poster promosi produk UMKM dengan memperhatikan kreativitas dan penyampaian informasi."
+                data-en="Created promotional poster designs for small business products with a focus on creativity and clear information.">
+                Membuat desain poster promosi produk UMKM dengan memperhatikan kreativitas dan penyampaian informasi.
+                </p>
+                <a href="#" class="project-link" data-id="Lihat Proyek" data-en="View Project">Lihat Proyek <i class="bx bx-link-external"></i></a>
+            </div>
+        </article>
+
+        <article class="project-card reveal">
+            <div class="project-image">
+                <img src="images/project3.jpg" alt="Digital Presentation">
+            </div>
+            <div class="project-content">
+                <span class="project-category">PRESENTATION</span>
+                <h3 data-id="Presentasi Digital" data-en="Digital Presentation">Presentasi Digital</h3>
+                <p
+                data-id="Membuat media presentasi pembelajaran yang informatif, terstruktur, dan menarik."
+                data-en="Created informative, well-structured, and engaging digital learning presentations.">
+                Membuat media presentasi pembelajaran yang informatif, terstruktur, dan menarik.
+                </p>
+                <a href="#" class="project-link" data-id="Lihat Proyek" data-en="View Project">Lihat hj
